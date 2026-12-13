@@ -1,0 +1,2 @@
+WIDTH, HEIGHT = 900, 650
+FPS = 60
